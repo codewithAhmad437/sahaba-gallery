@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahaba-e-Kiram Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SAHABA-E-KIRAM GALLERY</h1>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search Sahabi name..." aria-label="Search Sahabi name">
+      <div>
+        <button id="favorites">🤍 Favourites (0)</button>
+        <button id="theme">🌙 Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="featured">
+      <h2>✨ Random Sahabi</h2>
+      <div id="featuredCard"></div>
+      <button id="randomBtn" class="primary">🎲 Show Another</button>
+    </section>
+    <section id="gallery" class="gallery" aria-live="polite"></section>
+    <p id="empty" class="empty"></p>
+  </main>
+
+  <a class="about-link" href="about.html">About the Project</a>
+  <button id="backTop" title="Go to top">⬆</button>
+  <script src="script.js"></script>
+</body>
+</html>
